@@ -3,5 +3,6 @@ Feature code
 
 Changes made by Divya for Pull Request assignment.
 
+Hello from Divya - conflict practice
 hlooo
- hlo from prajwal 
+hlo from prajwal
